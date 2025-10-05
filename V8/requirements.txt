@@ -1,0 +1,7 @@
+numpy
+pandas
+shapely
+matplotlib
+folium
+notebook
+rasterio

@@ -1,0 +1,39 @@
+{
+  "processing_date": "2025-10-05T09:13:53.602232",
+  "total_files": 29,
+  "successful": 28,
+  "failed": 1,
+  "successful_files": [
+    "temperature_processed_2024-07-19.geojson",
+    "temperature_processed_2024-06-20.geojson",
+    "temperature_processed_2024-07-22.geojson",
+    "temperature_processed_2024-06-15.geojson",
+    "temperature_processed_2024-07-25.geojson",
+    "temperature_processed_2024-06-28.geojson",
+    "temperature_processed_2024-07-14.geojson",
+    "temperature_processed_2024-08-07.geojson",
+    "temperature_processed_2024-08-04.geojson",
+    "temperature_processed_2024-06-12.geojson",
+    "temperature_processed_2024-06-23.geojson",
+    "temperature_processed_2024-07-08.geojson",
+    "temperature_processed_2024-07-30.geojson",
+    "temperature_processed_2024-07-06.geojson",
+    "temperature_processed_2024-07-17.geojson",
+    "temperature_processed_2024-07-09.geojson",
+    "temperature_processed_2024-06-14.geojson",
+    "temperature_processed_2024-07-27.geojson",
+    "temperature_processed_2024-06-25.geojson",
+    "temperature_processed_2024-07-01.geojson",
+    "temperature_processed_2024-08-02.geojson",
+    "temperature_processed_2024-07-03.geojson",
+    "temperature_processed_2024-06-17.geojson",
+    "temperature_processed_2024-06-22.geojson",
+    "temperature_processed_2024-07-24.geojson",
+    "temperature_processed_2024-07-16.geojson",
+    "temperature_processed_2024-06-30.geojson",
+    "temperature_processed_2024-07-11.geojson"
+  ],
+  "failed_files": [
+    "SPL3SMP_E.006_Soil_Moisture_Retrieval_Data_AM_surface_temperature_doy2024214000000_aid0001.tif"
+  ]
+}

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test Layout - Frontend</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+        }
+        
+        .test-container {
+            display: flex;
+            height: 100vh;
+        }
+        
+        .map-area {
+            flex: 0 0 75%;
+            background: #f0f9ff;
+            border: 2px solid #2563eb;
+            position: relative;
+            z-index: 1;
+            overflow: hidden;
+        }
+        
+        .dashboard-area {
+            flex: 0 0 25%;
+            background: #f8fafc;
+            border-left: 3px solid #2563eb;
+            position: relative;
+            z-index: 10;
+            box-shadow: -2px 0 10px rgba(0, 0, 0, 0.1);
+            overflow-y: auto;
+        }
+        
+        .test-content {
+            padding: 20px;
+            text-align: center;
+        }
+        
+        .map-content {
+            color: #2563eb;
+            font-weight: bold;
+        }
+        
+        .dashboard-content {
+            color: #64748b;
+        }
+        
+        @media (max-width: 768px) {
+            .test-container {
+                flex-direction: column;
+            }
+            
+            .map-area {
+                flex: 0 0 60%;
+                min-height: 300px;
+            }
+            
+            .dashboard-area {
+                flex: 0 0 40%;
+                max-height: 40vh;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="test-container">
+        <div class="map-area">
+            <div class="test-content">
+                <div class="map-content">
+                    🗺️ ZONE CARTE (75%)<br>
+                    Z-index: 1<br>
+                    Overflow: hidden
+                </div>
+            </div>
+        </div>
+        
+        <div class="dashboard-area">
+            <div class="test-content">
+                <div class="dashboard-content">
+                    📊 DASHBOARD (25%)<br>
+                    Z-index: 10<br>
+                    Bordure + Ombre
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script>
+        console.log('Test layout chargé');
+        console.log('Carte: 75% de largeur, z-index: 1');
+        console.log('Dashboard: 25% de largeur, z-index: 10');
+    </script>
+</body>
+</html>

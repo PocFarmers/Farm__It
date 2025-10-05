@@ -1,0 +1,36 @@
+{
+  "name": "farmit-frontend",
+  "version": "1.0.0",
+  "description": "FarmIt - Jeu éducatif sur l'agriculture durable",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "serve": "vite preview"
+  },
+  "dependencies": {
+    "vue": "^3.3.4",
+    "leaflet": "^1.9.4",
+    "chart.js": "^4.4.0",
+    "vue-chartjs": "^5.2.0",
+    "axios": "^1.5.0",
+    "lodash": "^4.17.21"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^4.3.4",
+    "vite": "^4.4.9",
+    "sass": "^1.66.1"
+  },
+  "keywords": [
+    "vue",
+    "agriculture",
+    "education",
+    "leaflet",
+    "dashboard",
+    "farming",
+    "sustainability"
+  ],
+  "author": "FarmIt Team",
+  "license": "MIT"
+}

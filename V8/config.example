@@ -1,0 +1,27 @@
+# Configuration de l'application géospatiale
+
+# Mode de développement
+NODE_ENV=development
+
+# Ports
+FRONTEND_PORT=3000
+BACKEND_PORT=8000
+
+# URLs
+FRONTEND_URL=http://localhost:3000
+BACKEND_URL=http://localhost:8000
+
+# Chemins des données
+DATA_INPUTS_PATH=./data/inputs
+DATA_OUTPUTS_PATH=./data/outputs
+
+# Configuration du traitement des températures
+DEFAULT_TEMP_UNIT_FROM=kelvin
+DEFAULT_TEMP_UNIT_TO=celsius
+DEFAULT_MIN_TEMP=-50
+DEFAULT_MAX_TEMP=60
+
+# Configuration de la carte
+DEFAULT_MAP_CENTER_LAT=-4.3
+DEFAULT_MAP_CENTER_LNG=15.3
+DEFAULT_MAP_ZOOM=8
